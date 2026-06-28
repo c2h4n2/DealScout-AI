@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DealScout AI - Find the Best Laptop Deals</title>
+  <meta name="description" content="DealScout AI helps shoppers compare laptop deals, prices, specs, and recommendations in one place." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#">DealScout<span>AI</span></a>
+      <div class="nav-links">
+        <a href="#deals">Deals</a>
+        <a href="#compare">Compare</a>
+        <a href="#guides">Guides</a>
+        <a href="#about">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="eyebrow">AI-powered shopping assistant</p>
+        <h1>Find the best laptop deal without doing hours of research.</h1>
+        <p class="hero-subtitle">Compare prices, specs, and smart recommendations before you buy.</p>
+        <form class="search-box" onsubmit="event.preventDefault(); alert('Search feature coming soon!');">
+          <input type="search" placeholder="Search laptops, budgets, or use cases..." />
+          <button type="submit">Search</button>
+        </form>
+        <div class="popular-tags">
+          <a href="#deals">Student laptops</a>
+          <a href="#deals">Gaming under $1,000</a>
+          <a href="#deals">Budget laptops</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <p class="deal-label">DealScout Pick</p>
+        <h2>Best value laptop under $700</h2>
+        <p>Balanced performance, long battery life, and strong reviews for everyday users.</p>
+        <strong>$649</strong>
+        <a class="button" href="#compare">Compare prices</a>
+      </div>
+    </section>
+
+    <section id="deals" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">Today’s picks</p>
+        <h2>Featured laptop deals</h2>
+      </div>
+      <div class="deal-grid">
+        <article class="deal-card">
+          <div class="image-placeholder">Laptop</div>
+          <h3>Lenovo IdeaPad Slim 5</h3>
+          <p>Best for students and everyday work.</p>
+          <ul>
+            <li>16 GB RAM</li>
+            <li>512 GB SSD</li>
+            <li>Lightweight design</li>
+          </ul>
+          <div class="price-row"><span>From</span><strong>$649</strong></div>
+          <a class="button secondary" href="#">View deal</a>
+        </article>
+
+        <article class="deal-card">
+          <div class="image-placeholder">Laptop</div>
+          <h3>ASUS TUF Gaming A15</h3>
+          <p>Best gaming value under $1,000.</p>
+          <ul>
+            <li>RTX graphics</li>
+            <li>144 Hz display</li>
+            <li>Strong cooling</li>
+          </ul>
+          <div class="price-row"><span>From</span><strong>$899</strong></div>
+          <a class="button secondary" href="#">View deal</a>
+        </article>
+
+        <article class="deal-card">
+          <div class="image-placeholder">Laptop</div>
+          <h3>MacBook Air</h3>
+          <p>Best premium lightweight laptop.</p>
+          <ul>
+            <li>Excellent battery</li>
+            <li>Fast performance</li>
+            <li>Quiet fanless design</li>
+          </ul>
+          <div class="price-row"><span>From</span><strong>$999</strong></div>
+          <a class="button secondary" href="#">View deal</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="compare" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">Price comparison</p>
+        <h2>Compare popular stores</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Amazon</th>
+              <th>Best Buy</th>
+              <th>Walmart</th>
+              <th>Best option</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Lenovo IdeaPad Slim 5</td>
+              <td>$679</td>
+              <td>$649</td>
+              <td>$699</td>
+              <td><a href="#">Best Buy</a></td>
+            </tr>
+            <tr>
+              <td>ASUS TUF Gaming A15</td>
+              <td>$929</td>
+              <td>$899</td>
+              <td>$949</td>
+              <td><a href="#">Best Buy</a></td>
+            </tr>
+            <tr>
+              <td>MacBook Air</td>
+              <td>$999</td>
+              <td>$999</td>
+              <td>$1,049</td>
+              <td><a href="#">Amazon</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="disclaimer">Prices are sample placeholders for the prototype. Replace them with real affiliate/product feed data later.</p>
+    </section>
+
+    <section id="guides" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">Buying guides</p>
+        <h2>Shop smarter</h2>
+      </div>
+      <div class="guide-grid">
+        <a href="#">Best laptops under $500</a>
+        <a href="#">Best laptops for students</a>
+        <a href="#">Best gaming laptops under $1,000</a>
+        <a href="#">Chromebook vs Windows laptop</a>
+      </div>
+    </section>
+
+    <section id="about" class="section about container">
+      <p class="eyebrow">Why DealScout AI?</p>
+      <h2>We help shoppers make faster, better buying decisions.</h2>
+      <p>DealScout AI combines product research, price comparison, and plain-English recommendations so visitors can quickly find the right product for their budget.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 DealScout AI. All rights reserved.</p>
+      <p>Affiliate disclosure: We may earn a commission when users buy through links on this site.</p>
+    </div>
+  </footer>
+</body>
+</html>
